@@ -1,0 +1,23 @@
+openapi: 3.0.3
+info:
+  title: Report Service API
+  version: 1.0.0
+paths:
+  /api/reports:
+    get:
+      summary: List reports
+      responses:
+        '200': {description: OK}
+    post:
+      summary: Create report
+      responses:
+        '201': {description: Created}
+  /api/reports/{id}:
+    get:
+      summary: Get report by id
+      responses:
+        '200': {description: OK}
+    delete:
+      summary: Delete report
+      responses:
+        '204': {description: Deleted}
